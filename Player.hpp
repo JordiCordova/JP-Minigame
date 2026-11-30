@@ -5,8 +5,8 @@ class Player {
     public:
     //Player(int nourishment=10, int max_nourishment=10, int sanity=10, int max_sanity=10);
     bool eat(int chip_bags);
-    void setName();
-    void getName();
+    std::string setName();
+    std::string getName();
    void monologue(int monologue_counter);
     
 
