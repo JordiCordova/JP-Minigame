@@ -14,3 +14,11 @@ bool Player::eat(int chip_bags) {
         return true;
     }
 }
+
+void Player::setName(){
+    std::cin>>player_name;
+}
+
+void Player::getName(){
+    std::cout<<player_name;
+}
