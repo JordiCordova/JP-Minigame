@@ -7,6 +7,8 @@ class Player {
     bool eat(int chip_bags);
     void setName();
     void getName();
+   void monologue(int monologue_counter);
+    
 
 
     private:
@@ -14,6 +16,7 @@ class Player {
     std::string player_name;
     int nourishment, max_nourishment;
     int sanity, max_sanity;
+    int monologue_counter;
     
 };
 

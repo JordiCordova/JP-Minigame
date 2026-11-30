@@ -16,9 +16,15 @@ bool Player::eat(int chip_bags) {
 }
 
 void Player::setName(){
-    std::cin>>player_name;
+   std::cin>> player_name;
 }
 
 void Player::getName(){
     std::cout<<player_name;
+}
+
+void Player::monologue(int monologue_counter) {
+    if(monologue_counter==0){
+std::cout<<"";
+}
 }
